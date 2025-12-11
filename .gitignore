@@ -1,0 +1,29 @@
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+
+# ---- Virtual Environment ----
+venv/
+env/
+.venv/
+
+# ---- Streamlit ----
+.streamlit/secrets.toml
+
+# ---- OS / Editor ----
+.DS_Store
+Thumbs.db
+.vscode/
+
+# ---- Data artifacts ----
+*.log
+*.tmp
+
+# ---- Python build ----
+build/
+dist/
+*.egg-info/
